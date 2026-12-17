@@ -1,0 +1,34 @@
+{
+  "display_information": {
+    "name": "ASCII Bot",
+    "description": "Send messages as ASCII Bot",
+    "background_color": "#2c2d30"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "ASCII Bot",
+      "always_online": false
+    },
+    "slash_commands": [
+      {
+        "command": "/ascii",
+        "description": "Send a message as ASCII Bot",
+        "usage_hint": "send <message>",
+        "should_escape": false,
+        "url": "https://example.com/slack/commands"
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "chat:write"
+      ]
+    }
+  },
+  "settings": {
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}
