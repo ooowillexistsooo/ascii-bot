@@ -1,0 +1,14 @@
+{
+  "name": "ascii-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Slack bot that sends messages as ASCII Bot.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
